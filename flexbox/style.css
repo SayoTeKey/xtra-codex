@@ -1,0 +1,14 @@
+/* Die Grundeigenschaften von einer CSS Flexbox müssen wir immer auf die Parent Klasse/ID/Tag vergeben */
+
+.flex-parent{
+    display: flex;
+/* Mit zusätzlichen Informationen gebe ich spezifische Anweisungen der Ordnung der Kinder an */
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 10px;
+    align-content: center;
+    /* Short Hand Properties */
+    flex-flow: column wrap;
+}

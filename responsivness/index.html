@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Responsivness</title>
+  </head>
+  <body>
+    <header>
+      <h1>Reagierende Textgröße</h1>
+      <p>Dieser Text passt sich der Bildschirmbreite an.</p>
+    </header>
+    <main>
+      <div class="box">
+        <h2>Fluid Image</h2>
+        <div class="image-container">
+          <picture>
+            <source srcset="./assets/Elefant.jpg" media="(min-width:1200px)" />
+            <source
+              srcset="
+                https://st2.depositphotos.com/1037178/6992/v/600/depositphotos_69922451-stock-illustration-cartoon-funny-mosquito.jpg
+              "
+              media="(min-width: 576px)"
+            />
+            <img src="https://unsplash.it/1000/1000" alt="Responsive Design" />
+          </picture>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+.persons {
+  display: flex;
+  gap: 1em;
+  padding: 1em;
+  /* Wrap dient hier zum Umbruch vom Bild ohne Flexbox */
+  flex-wrap: wrap;
+}
+.person {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* Ein Element in einem Container kann ebenfalls ein flex item sein. Das Problem ist, wie groß diese neue "Karte" sein sollte */
+  flex-basis: 300px;
+  /* Wenn wir den flex grow/ flex shrink setzen, können wir kontrollieren, wieviel extra Platz genutzt werden soll oder wieviel entfernt werden soll */
+  flex-grow: 1;
+  /* Wenn nicht genug Platz ist, kann ich Elemente "verkleinern" */
+  flex-shrink: 1;
+  /* In diesem Beispiel bringt uns flex-shrink noch nichts */
+
+  /* HINWEIS/MERKE: Es macht keinen Sinn, grow/shrink mit wrap zu verwenden! */
+}
+.important {
+  /* Für das ändern der Verhältnisse können wir die Eigenschaften z.B. auf 2 erhöhen */
+
+  flex-grow: 2;
+  flex-shrink: 2;
+  /* Mit oder kann ich die Reihenfolge der HTML Tag Flexitems verändern */
+  /* order: -1; */
+}
+.person img {
+  width: 100%;
+  object-fit: cover;
+}
+h2,
+p {
+  text-align: center;
+}
+button {
+  margin: 0 auto;
+  display: block;
+}
